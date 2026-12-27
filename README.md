@@ -1,6 +1,16 @@
 # firefighting-robot
 Arduino-based firefighting robot featuring flame detection, Bluetooth-controlled movement, and an automatic water-spraying mechanism.
 
+
+## Project Overview
+
+The Firefighting Robot is an Arduino Uno-based prototype designed to detect fire using flame sensors and assist in fire response through a remotely controlled mobile platform.
+
+The robot uses three flame sensors to monitor the surrounding area. Bluetooth communication through the HC-05 module allows the operator to control its movement remotely. When a flame is detected, the system activates a water pump through a relay module and uses an SG90 servo motor to sweep the water nozzle.
+
+The project demonstrates the integration of embedded systems, sensor-based detection, wireless communication, motor control, and automated actuation.
+
+
 ## Project Gallery
 
 ### 1. Front View
@@ -20,3 +30,4 @@ Arduino-based firefighting robot featuring flame detection, Bluetooth-controlled
 
 ### 6. Front Side View
 ![Front Side View](images/06-front-side-view.jpg)
+
