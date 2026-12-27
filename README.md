@@ -64,6 +64,16 @@ The project demonstrates the integration of embedded systems, sensor-based detec
 
 7. **Robot Movement:** The four DC geared motors allow the robot to move forward, backward, left, and right through Bluetooth commands.
 
+
+## Software and Technologies
+
+- **Arduino IDE:** Used to write and upload the Arduino program.
+- **Embedded C/C++:** Programming language used for robot control.
+- **Arduino Uno R3:** Main microcontroller.
+- **Bluetooth Communication:** Wireless communication between the Android smartphone and robot using HC-05.
+- **Bluetooth RC Controller APK:** [Download Android App](https://roboarmypublicfiles.s3.ap-south-1.amazonaws.com/code/Bluetooth+RC+Controller.apk)
+- **Servo Library:** Used to control the SG90 servo motor.
+
   
 ## Project Gallery
 
