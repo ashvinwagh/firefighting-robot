@@ -74,6 +74,13 @@ The project demonstrates the integration of embedded systems, sensor-based detec
 - **Bluetooth RC Controller APK:** [Download Android App](https://roboarmypublicfiles.s3.ap-south-1.amazonaws.com/code/Bluetooth+RC+Controller.apk)
 - **Servo Library:** Used to control the SG90 servo motor.
 
+
+## Source Code
+
+The complete Arduino source code for this project is available below.
+
+- **Main Program:** [Firefighting Robot Arduino Code](./firefighting_robot.ino)
+
   
 ## Project Gallery
 
