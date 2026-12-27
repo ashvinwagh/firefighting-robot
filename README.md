@@ -47,6 +47,23 @@ The project demonstrates the integration of embedded systems, sensor-based detec
 - **Four-Wheel Drive:** Four DC geared motors provide robot movement.
 - **Arduino-Based System:** Arduino Uno manages sensor readings, motor movement, and water-spraying operations.
 
+
+## Working Principle
+
+1. **System Initialization:** The Arduino Uno initializes the flame sensors, motor driver, Bluetooth module, relay, and servo motor.
+
+2. **Bluetooth Remote Control:** An Android smartphone running the Bluetooth RC Controller APK connects to the HC-05 Bluetooth module. The app sends movement commands wirelessly to the Arduino Uno.
+
+3. **Flame Detection:** Three flame sensors continuously monitor the surroundings for fire.
+
+4. **Fire Response:** When a flame is detected, the Arduino activates the water pump through the relay module.
+
+5. **Nozzle Movement:** The SG90 servo moves the nozzle between different angles to distribute water.
+
+6. **Pump Control:** When no flame is detected, the water pump switches OFF and the nozzle returns to its centre position.
+
+7. **Robot Movement:** The four DC geared motors allow the robot to move forward, backward, left, and right through Bluetooth commands.
+
   
 ## Project Gallery
 
