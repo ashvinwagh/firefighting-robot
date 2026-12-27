@@ -102,3 +102,12 @@ The complete Arduino source code for this project is available below.
 ### 6. Front Side View
 ![Front Side View](images/06-front-side-view.jpg)
 
+
+## Project Status
+
+The firefighting robot prototype has been assembled and tested. Bluetooth-based movement control, flame detection, and the automatic water-spraying mechanism have been implemented.
+
+## Disclaimer
+
+This project is an educational prototype developed for learning and demonstration purposes. It is not intended to replace professional firefighting equipment or be used in real emergency situations.
+
