@@ -25,7 +25,7 @@ The project demonstrates the integration of embedded systems, sensor-based detec
 | 6 | SG90 9g Servo Motor | 1 | Controls water nozzle direction |
 | 7 | 5V Single-Channel Relay Module | 1 | Switches the water pump |
 | 8 | 5V DC Water Pump | 1 | Pumps water for spraying |
-| 9 | 18650 Li-ion Battery Cells | 2 | Main power source (2S configuration) |
+| 9 | 18650 Li-ion Battery Cells | 4 | Main power source (2S configuration) |
 | 10 | Small Breadboard | 1 | Circuit connections |
 | 11 | Jumper Wires | As required | Electrical connections |
 
