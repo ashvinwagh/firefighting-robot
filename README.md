@@ -11,6 +11,43 @@ The robot uses three flame sensors to monitor the surrounding area. Bluetooth co
 The project demonstrates the integration of embedded systems, sensor-based detection, wireless communication, motor control, and automated actuation.
 
 
+## Hardware Components
+
+### Electronic Components
+
+| No. | Component | Quantity | Purpose |
+|---|---|---:|---|
+| 1 | Arduino Uno R3 | 1 | Main controller |
+| 2 | L298N Motor Driver | 1 | Controls DC motor movement |
+| 3 | HC-05 Bluetooth Module | 1 | Wireless remote control |
+| 4 | Flame Sensor Modules | 3 | Detects flame from different directions |
+| 5 | DC Geared Motors | 4 | Four-wheel robot movement |
+| 6 | SG90 9g Servo Motor | 1 | Controls water nozzle direction |
+| 7 | 5V Single-Channel Relay Module | 1 | Switches the water pump |
+| 8 | 5V DC Water Pump | 1 | Pumps water for spraying |
+| 9 | 18650 Li-ion Battery Cells | 2 | Main power source (2S configuration) |
+| 10 | Small Breadboard | 1 | Circuit connections |
+| 11 | Jumper Wires | As required | Electrical connections |
+
+### Mechanical Components and Accessories
+
+- Four-wheel-drive robot chassis
+- Water pump pipe and tubing
+- Water container
+- Battery holders
+- Mounting and assembly accessories
+
+
+## Key Features
+
+- **Bluetooth-Based Control:** Control the robot wirelessly using an Android smartphone.
+- **Flame Detection:** Three flame sensors detect fire from the left, centre, and right directions.
+- **Automatic Water Spraying:** The water pump activates through a relay when fire is detected.
+- **Servo-Controlled Nozzle:** The SG90 servo moves the nozzle to spray water in different directions.
+- **Four-Wheel Drive:** Four DC geared motors provide robot movement.
+- **Arduino-Based System:** Arduino Uno manages sensor readings, motor movement, and water-spraying operations.
+
+  
 ## Project Gallery
 
 ### 1. Front View
