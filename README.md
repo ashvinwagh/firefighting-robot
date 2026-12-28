@@ -38,6 +38,21 @@ The project demonstrates the integration of embedded systems, sensor-based detec
 - Mounting and assembly accessories
 
 
+## Circuit Diagram
+
+The circuit schematic of the Firefighting Robot was designed using EasyEDA. It shows the connections between the Arduino Uno, L298N motor driver, HC-05 Bluetooth module, flame sensors, servo motor, relay module, and other hardware components.
+
+### Schematic
+
+![Firefighting Robot Circuit Diagram](circuit/Schematic_Firefighting-Robot_2026-12-28.svg)
+
+### Circuit Design Files
+
+- [View Circuit Diagram (PDF)](circuit/Schematic_Firefighting-Robot_2026-12-28.pdf)
+- [View SVG Schematic](circuit/Schematic_Firefighting-Robot_2026-12-28.svg)
+- [EasyEDA Project Data (JSON)](circuit/SCH_Firefighting-Robot_2026-12-28.json)
+
+
 ## Key Features
 
 - **Bluetooth-Based Control:** Control the robot wirelessly using an Android smartphone.
